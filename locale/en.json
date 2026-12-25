@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar pin memory",
+    "description": "Remembers which left-sidebar panels you unpinned, so they stay in More across reloads and restarts.",
+    "detail": "docs/DETAIL.md"
+  }
+}

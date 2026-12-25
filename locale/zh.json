@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "侧栏固定记忆",
+    "description": "记住左侧栏面板的取消固定选择，刷新或重启后仍收在「更多」里。",
+    "detail": "docs/DETAIL.md"
+  }
+}
