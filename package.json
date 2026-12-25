@@ -4,7 +4,7 @@
   "private": true,
   "description": "Remembers which left-sidebar panels you unpinned, so they stay in More across reloads and restarts.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "index.js",
   "exports": {
     ".": "./index.js",
